@@ -1,0 +1,24 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Firmware build output
+.pio/
+build/
+*.bin
+*.elf
+*.map
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local scratch
+tmp/
+*.log
